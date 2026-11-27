@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Abdelmalek BENMEZIANE</h1>
-<h3 align="center">A computer science enthusiast graduated | Part-time teacher</h3>
+<h3 align="center">MSc in Bioinformatics | Python Developer | Self-Employed | Exploring WordPress & Web Development</h3>
 
 <p align="left"> 
   <img src="https://komarev.com/ghpvc/?username=BENMEZIAN&label=Profile%20views&color=0e75b6&style=flat" alt="benmezian" /> </p>
