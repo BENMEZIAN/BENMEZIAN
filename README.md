@@ -124,7 +124,7 @@ Through AlgoCrafters, I share educational content designed to make programming e
   </a>
   &nbsp;&nbsp;&nbsp;
   <a href="https://alison.com/" target="_blank">
-    <img src="https://cdn.simpleicons.org/alison/2E8B57" width="50" height="50" alt="Alison"/>
+    <img src="https://img.shields.io/badge/Alison-Online%20Learning-2E8B57?style=for-the-badge" alt="Alison"/>
   </a>
   &nbsp;&nbsp;&nbsp;
   <a href="https://www.udemy.com/" target="_blank">
