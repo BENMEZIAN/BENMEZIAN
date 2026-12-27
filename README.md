@@ -154,3 +154,37 @@ Explore my GitHub activity and repositories:
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=BENMEZIAN&layout=compact&theme=tokyonight&hide_border=true" height="180" alt="Top Languages" />
 </p>
 
+
+---
+
+## 📈 Contribution Analytics
+
+### 📊 Yearly Activity
+
+<p align="center">
+  <img
+    src="https://github-stats-livid-three.vercel.app/activity?user=BENMEZIAN&theme=dark&palette=ice&style=aurora"
+    width="100%"
+    alt="Yearly GitHub Activity"
+  />
+</p>
+
+### 🧊 3D Contribution Field
+
+<p align="center">
+  <img
+    src="https://github-stats-livid-three.vercel.app/field?user=BENMEZIAN&theme=dark&palette=ice"
+    width="100%"
+    alt="3D GitHub Contribution Field"
+  />
+</p>
+
+### 🔥 Contribution Streak
+
+<p align="center">
+  <img
+    src="https://github-stats-livid-three.vercel.app/streak?user=BENMEZIAN&theme=dark&palette=ice"
+    width="75%"
+    alt="GitHub Contribution Streak"
+  />
+</p>
