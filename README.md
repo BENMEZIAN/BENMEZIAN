@@ -107,12 +107,48 @@ Through AlgoCrafters, I share educational content designed to make programming e
 
 ## 🎓 Certifications & Continuous Learning
 
-- 39 online certificates.
-- 7 completed online courses.
+- 42 online certificates.
+- 9 completed online courses.
 - Continuous learning in software development, programming, databases, data science, and Agile methodologies.
 
 **Recently completed:**
 - Agile for Beginners — Great Learning.
+
+---
+
+## 📚 Learning Platforms
+
+<p align="center">
+  <a href="https://www.mygreatlearning.com/" target="_blank">
+    <img src="https://cdn.simpleicons.org/greatlearning/0E39A9" width="50" height="50" alt="Great Learning"/>
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://alison.com/" target="_blank">
+    <img src="https://cdn.simpleicons.org/alison/2E8B57" width="50" height="50" alt="Alison"/>
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.udemy.com/" target="_blank">
+    <img src="https://cdn.simpleicons.org/udemy/A435F0" width="50" height="50" alt="Udemy"/>
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.geeksforgeeks.org/user/abdelmalek/" target="_blank">
+    <img src="https://cdn.simpleicons.org/geeksforgeeks/2F8D46" width="50" height="50" alt="GeeksforGeeks"/>
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.hackerrank.com/profile/abdelmalek2" target="_blank">
+    <img src="https://cdn.simpleicons.org/hackerrank/00EA64" width="50" height="50" alt="HackerRank"/>
+  </a>
+</p>
+
+<p align="center">
+  <b>
+    <a href="https://www.mygreatlearning.com/">Great Learning</a> &nbsp;|&nbsp;
+    <a href="https://alison.com/">Alison</a> &nbsp;|&nbsp;
+    <a href="https://www.udemy.com/">Udemy</a> &nbsp;|&nbsp;
+    <a href="https://www.geeksforgeeks.org/user/abdelmalek/">GeeksforGeeks</a> &nbsp;|&nbsp;
+    <a href="https://www.hackerrank.com/profile/abdelmalek2">HackerRank</a>
+  </b>
+</p>
 
 ---
 
