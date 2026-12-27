@@ -146,13 +146,11 @@ Explore my GitHub activity and repositories:
 
 
 
+
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="./profile/stats.svg" alt="GitHub Stats" height="180" />
-  <img src="./profile/top-langs.svg" alt="Top Languages" height="180" />
+  <img src="https://github-stats-extended.vercel.app/api?username=BENMEZIAN&show_icons=true&theme=tokyonight&hide_border=true" height="180" alt="GitHub Stats" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=BENMEZIAN&layout=compact&theme=tokyonight&hide_border=true" height="180" alt="Top Languages" />
 </p>
 
-<p align="center">
-  <img src="./profile/streak.svg" alt="GitHub Contribution Streak" width="70%" />
-</p>
