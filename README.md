@@ -107,12 +107,12 @@ Through AlgoCrafters, I share educational content designed to make programming e
 
 ## 🎓 Certifications & Continuous Learning
 
-- 42 online certificates.
+- 43 online certificates.
 - 9 completed online courses.
 - Continuous learning in software development, programming, databases, data science, and Agile methodologies.
 
 **Recently completed:**
-- Agile for Beginners — Great Learning.
+- WordPress Fundamentals - Content Management System (CMS) — Alison.
 
 ---
 
